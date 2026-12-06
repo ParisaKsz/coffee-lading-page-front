@@ -2,7 +2,7 @@
 
 A modern and responsive coffee shop landing page built with **HTML, CSS, and Tailwind CSS**.
 
-**Live Demo:** ([https://parisaksz.github.io/coffee-lading-page-front/](https://parisaksz.github.io/coffee-lading-page-front/))
+**Live Demo:** (https://parisaksz.github.io/coffee-lading-page-front/)
 
 **Technologies:**
 - HTML5
@@ -25,15 +25,25 @@ A modern and responsive coffee shop landing page built with **HTML, CSS, and Tai
 coffee-shop/
 │
 ├── public/
+
 │   ├── index.html
+
 │   ├── images/
+
 │   │   ├── products/
+
 │   │   └── svgs/
+
 │   ├── styles/
+
 │   │   └── app.css
+
 │   └── scripts/
+
 │       ├── app.js
+
 │       └── swiper-bundle.min.js
+
 │
 └── src/
     └── input.css
