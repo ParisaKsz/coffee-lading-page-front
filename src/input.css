@@ -1,0 +1,145 @@
+@import "tailwindcss";
+/* @import "tailwindcss"; */
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+    --color-brown-900: #634832; 
+    --color-brown-600: #967259; 
+    --color-brown-300: #DBC1AC; 
+    --color-brown-100: #ECE0D1; 
+
+
+    --shadow-normal: 0 1px 10px rgba(0, 0, 0, 0.05); 
+
+    --radius-4xl: 2rem; 
+
+    --font-Dana-Regular: "Dana Regular";
+    --font-Dana-Medium: "Dana Medium";
+    --font-Dana-DemiBold: "Dana DemiBold";
+    --font-Morabba-Light: "Morabba Light";
+    --font-Morabba-Medium: "Morabba Medium";
+    --font-Morabba-Bold: "Morabba Bold";
+    
+    --tracking-tightest: -0.065em; 
+  
+    --breakpoint-b352px: 22rem;
+    --breakpoint-b400px: 25rem;
+
+  }
+
+  @utility box-shadow-custom {
+    box-shadow: 0 1px 10px rgb(0 0 0 / 5%);
+  }
+
+  @utility text-shadow-custom {
+    text-shadow: 0 0 10px rgb(0 0 0 / 40%);
+  }
+
+  @utility bg-header-desktop {
+    background-image: url("../images/headerBgDesktop.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  @utility bg-header-mobile {
+    background-image: url("../images/headerBgMobile.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+
+  @utility bg-category-right {
+    background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.1)
+    ),
+    url("../images/category-right.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  @utility bg-categry-left {
+    background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.1)
+    ),
+    url("../images/category-left.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  
+  @utility bg-main {
+    background-image:
+      linear-gradient(
+        rgba(243, 244, 246, 0.65),
+        rgba(243, 244, 246, 0.65)
+      ),
+      url("../images/body-bg.png");
+  
+    background-repeat: no-repeat;
+  
+    @variant dark {
+      background-image:
+        linear-gradient(
+          rgba(39, 39, 42, 0.15),
+          rgba(39, 39, 42, 0.15)
+        ),
+        url("../images/body-bg.png");
+    }
+  }
+
+  @utility custom-container{
+    @apply max-w-7xl mx-auto px-4 lg:px-2.5;
+  }
+
+  @font-face {
+    font-family: "Dana Regular";   
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/public/fonts/Dana/woff2/DanaFaNum-Regular.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Dana Medium";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("/public/fonts/Dana/woff2/DanaFaNum-Medium.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Dana DemiBold";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("/public/fonts/Dana/woff2/DanaFaNum-DemiBold.woff2") format("woff2");
+  }
+
+
+  @font-face {
+    font-family: "Morabba Light";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("/public/fonts/Morabba/woff2/Morabba-Light.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Morabba Medium";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("/public/fonts/Morabba/woff2/Morabba-Medium.woff2") format("woff2");
+  }
+
+  @font-face {
+    font-family: "Morabba Bold";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/public/fonts/Morabba/woff2/Morabba-Bold.woff2") format("woff2");
+  }
+
